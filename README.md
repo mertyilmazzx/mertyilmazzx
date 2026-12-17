@@ -44,3 +44,4 @@ Merhaba, ben Mert Yılmaz. Yapay Zeka ve Veri Mühendisliği 3. sınıf öğrenc
 Makine öğrenmesi, derin öğrenme veya veri mühendisliği alanında staj arıyorum. Şu an SQL, veri mühendisliği araçları (Airflow, PySpark), bulut temelleri ve LLM tabanlı sistemler (RAG) üzerine çalışıyorum.
 
 Öne çıkan projem [CineMatch](https://github.com/mertyilmazzx/cinematch): transformer tabanlı bir derin öğrenme modeliyle (Sentence-BERT) ölçülen konu benzerliğini, işbirlikçi filtrelemeyi ve ağırlıklı puanı birleştiren hibrit bir film öneri sistemi.
+
