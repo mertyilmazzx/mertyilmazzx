@@ -13,7 +13,7 @@ Recommends films from 45.3K titles by combining plot similarity from a transform
 ## Tech I work with
 
 - **Deep learning:** PyTorch, neural networks, convolutional neural networks (CNNs), transformer models, CUDA (GPU)
-- **NLP & LLMs:** Hugging Face Transformers, Sentence-BERT embeddings, RAG (hybrid semantic + BM25 search, citation/schema guardrails)
+- **NLP & LLMs:** Hugging Face Transformers, Sentence-BERT embeddings, RAG, semantic similarity
 - **Machine learning:** scikit-learn, recommender systems (content-based and collaborative filtering), matrix factorisation (SVD)
 - **Computer vision:** image classification with CNNs, OpenCV
 - **Data analysis and visualisation:** pandas, NumPy, SciPy, Matplotlib, Jupyter
