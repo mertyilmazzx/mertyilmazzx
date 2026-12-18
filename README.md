@@ -18,7 +18,6 @@ Recommends films from 45.3K titles by combining plot similarity from a transform
 - **Computer vision:** image classification with CNNs, OpenCV
 - **Data analysis and visualisation:** pandas, NumPy, SciPy, Matplotlib, Jupyter
 - **Backend & data:** Python, SQL, FastAPI, Pydantic, SQLAlchemy, WebSockets, pytest
-- **Web:** JavaScript, HTML/CSS
 - **Mobile:** Flutter (Dart)
 - **Tools:** Git, GitHub Actions, Docker, Hugging Face Spaces
 - **Other languages:** C++, C#, Java
